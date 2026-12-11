@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -9,13 +10,13 @@
 <meta name="apple-mobile-web-app-title" content="SIERO PLANT">
 <title>SIERO PLANT — iPhone</title>
 <style>
-:root{--bg:#ffffff;--s1:#ffffff;--s2:#f3f6fa;--border:#d8e0ea;--gold:#f0c431;--blue:#2874c7;--violet:#7052c8;--orange:#c85b2a;--green:#16834a;--txt:#202936;--muted:#586579;--dim:#7b8798}
+:root{--bg:#fff;--s1:#fff;--s2:#f3f6fa;--border:#d8e0ea;--gold:#f0c431;--blue:#2874c7;--violet:#7052c8;--orange:#c85b2a;--green:#16834a;--txt:#202936;--muted:#586579;--dim:#7b8798}
 *{box-sizing:border-box}html{color-scheme:light;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:calc(12px + env(safe-area-inset-top)) 16px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .brand{font-size:22px;font-weight:900;letter-spacing:1.4px;color:var(--gold);line-height:1}.subtitle{font-size:10px;color:var(--dim);letter-spacing:1.3px;text-transform:uppercase;margin-top:6px}.status{font-size:10px;border:1px solid #264333;color:var(--green);padding:5px 8px;border-radius:100px;white-space:nowrap}
 main{max-width:780px;margin:0 auto;padding:18px 14px calc(100px + env(safe-area-inset-bottom))}.section{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:var(--muted);margin:7px 3px 12px}.steps{display:grid;grid-template-columns:1fr;gap:0}.step{position:relative}.card{background:var(--s1);border:1px solid var(--border);border-radius:15px;padding:16px;box-shadow:0 3px 16px #1c2b3a0d}.topline{display:flex;align-items:center;justify-content:space-between;gap:9px}.tag{font-size:10px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}.seq{font-size:11px;color:var(--dim);font-weight:700}.name{font-size:18px;font-weight:700;margin:5px 0 2px}.desc{color:var(--muted);font-size:12px;margin:0 0 14px}.connector{height:35px;display:flex;align-items:center;justify-content:center;gap:8px;color:var(--muted);font-size:11px}.connector:before{content:"";height:20px;width:2px;background:var(--border)}.connector:after{content:"↓";color:var(--gold);font-size:18px}.connector span{min-width:95px;text-align:center;background:var(--s2);border-radius:50px;padding:4px 8px;font-variant-numeric:tabular-nums}
-.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metric{background:var(--s2);border-radius:9px;padding:10px}.metric .ml{color:var(--muted);font-size:10px;margin-bottom:5px}.metric .mv{font-size:16px;font-weight:750;font-variant-numeric:tabular-nums}.metric.full{grid-column:1/-1}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{min-width:0}.field.wide{grid-column:1/-1}label{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}.inputwrap{display:flex;align-items:center;gap:7px;background:var(--s2);border:1px solid var(--border);border-radius:9px;padding:0 11px;min-width:0}.inputwrap:focus-within{border-color:var(--gold)}input[type=number]{width:100%;min-width:0;background:transparent;color:var(--txt);border:0;outline:0;height:47px;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;appearance:textfield}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{appearance:none}.unit{font-size:11px;color:var(--muted);white-space:nowrap}.tank{position:relative;height:47px;background:var(--s2);border:1px solid var(--border);border-radius:9px;overflow:hidden;margin:12px 0 7px}.fill{position:absolute;left:0;bottom:0;width:100%;height:0;transition:height .25s}.tank span{position:absolute;right:10px;top:11px;font-size:15px;font-weight:800}.volume{font-size:30px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums;margin-bottom:14px}.volume small{font-size:13px;color:var(--muted);font-weight:500}.bags{font-size:56px;line-height:1.1;font-weight:900;color:var(--green);font-variant-numeric:tabular-nums}.notice{padding:12px 14px;border:1px solid #e6d7a8;border-radius:10px;color:#67521d;background:#fff9e8;font-size:12px;margin-top:18px}.summary{margin-top:22px}.summary .card{padding:8px 15px}.sumrow{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--border)}.sumrow:last-child{border-bottom:0}.sumrow span:first-child{color:var(--muted);font-size:12px}.sumrow strong{text-align:right;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}.buttons{display:flex;gap:10px;margin-top:14px}.btn{border:0;border-radius:10px;padding:13px 12px;min-height:46px;font-weight:750;background:var(--gold);color:#141414;flex:1}.btn.secondary{background:var(--s2);color:var(--txt);border:1px solid var(--border)}.footer{font-size:11px;color:var(--dim);text-align:center;margin-top:24px}.toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#263449;color:#fff;padding:10px 15px;border-radius:30px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10;white-space:nowrap}.toast.show{opacity:1}
-@media(min-width:650px){main{padding:24px 24px 70px}.fields{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:21px}.brand{font-size:24px}}@media(max-width:350px){.fields{grid-template-columns:1fr}.field.wide{grid-column:auto}.brand{font-size:19px}.name{font-size:16px}}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metric{background:var(--s2);border-radius:9px;padding:10px}.metric .ml{color:var(--muted);font-size:10px;margin-bottom:5px}.metric .mv{font-size:16px;font-weight:750;font-variant-numeric:tabular-nums}.metric.full{grid-column:1/-1}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{min-width:0}.field.wide{grid-column:1/-1}label{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}.inputwrap{display:flex;align-items:center;gap:7px;background:var(--s2);border:1px solid var(--border);border-radius:9px;padding:0 11px;min-width:0}.inputwrap:focus-within{border-color:var(--gold)}input[type=number],input[readonly]{width:100%;min-width:0;background:transparent;color:var(--txt);border:0;outline:0;height:47px;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;appearance:textfield}input[readonly]{color:var(--violet)}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{appearance:none}.unit{font-size:11px;color:var(--muted);white-space:nowrap}.tank{position:relative;height:47px;background:var(--s2);border:1px solid var(--border);border-radius:9px;overflow:hidden;margin:12px 0 7px}.fill{position:absolute;left:0;bottom:0;width:100%;height:0;transition:height .25s}.tank span{position:absolute;right:10px;top:11px;font-size:15px;font-weight:800}.volume{font-size:30px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums;margin-bottom:14px}.volume small{font-size:13px;color:var(--muted);font-weight:500}.bags{font-size:56px;line-height:1.1;font-weight:900;color:var(--green);font-variant-numeric:tabular-nums}.notice{padding:12px 14px;border:1px solid #e6d7a8;border-radius:10px;color:#67521d;background:#fff9e8;font-size:12px;margin-top:18px}.summary{margin-top:22px}.summary .card{padding:8px 15px}.sumrow{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--border)}.sumrow:last-child{border-bottom:0}.sumrow span:first-child{color:var(--muted);font-size:12px}.sumrow strong{text-align:right;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}.buttons{display:flex;gap:10px;margin-top:14px}.btn{border:0;border-radius:10px;padding:13px 12px;min-height:46px;font-weight:750;background:var(--gold);color:#141414;flex:1}.btn.secondary{background:var(--s2);color:var(--txt);border:1px solid var(--border)}.footer{font-size:11px;color:var(--dim);text-align:center;margin-top:24px}.toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#263449;color:#fff;padding:10px 15px;border-radius:30px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10;white-space:nowrap}.toast.show{opacity:1}
+@media(min-width:650px){main{padding:24px 24px 70px}.card{padding:21px}.brand{font-size:24px}}@media(max-width:350px){.fields{grid-template-columns:1fr}.field.wide{grid-column:auto}.brand{font-size:19px}.name{font-size:16px}}
 </style>
 </head>
 <body>
@@ -23,15 +24,96 @@ main{max-width:780px;margin:0 auto;padding:18px 14px calc(100px + env(safe-area-
 <main>
 <div class="section">▸ Percorso di produzione</div>
 <div class="steps">
-<section class="step"><div class="card" style="border-color:#243e60"><div class="topline"><span class="tag" style="color:var(--blue)">Serbatoio 1</span><span class="seq">01 / 07</span></div><h2 class="name">Siero crudo iniziale</h2><p class="desc">Quantità di siero da lavorare</p><div class="tank"><div class="fill" id="fill-t0" style="background:#3888e844"></div><span id="pct-t0" style="color:var(--blue)">0%</span></div><div class="volume" style="color:var(--blue)"><span id="vol-t0">0</span> <small>hL</small></div><div class="fields"><div class="field"><label for="raw-qty">Quantità lavorazione</label><div class="inputwrap"><input id="raw-qty" type="number" min="0" step="10" inputmode="decimal" value="500"><span class="unit">hL</span></div></div><div class="field"><label for="cap-t0">Capacità massima</label><div class="inputwrap"><input id="cap-t0" type="number" min="1" inputmode="decimal" value="1000"><span class="unit">hL</span></div></div></div></div><div class="connector"><span id="arr-0">—</span></div></section>
-<section class="step"><div class="card" style="border-color:#392b65"><div class="topline"><span class="tag" style="color:var(--violet)">F02 · HIRO</span><span class="seq">02 / 07</span></div><h2 class="name">1ª concentrazione</h2><p class="desc">Target indicativo: 30 °Brix</p><div class="fields"><div class="field"><label for="fin-2">Portata ingresso</label><div class="inputwrap"><input id="fin-2" type="number" min="0.01" inputmode="decimal" value="22500"><span class="unit">L/h</span></div></div><div class="field"><label for="fout-2">Portata uscita</label><div class="inputwrap"><input id="fout-2" type="number" min="0.01" inputmode="decimal" value="4000"><span class="unit">L/h</span></div></div></div><div class="metrics"><div class="metric"><div class="ml">Rapporto concentrazione</div><div class="mv" id="ratio-2" style="color:var(--violet)">—</div></div><div class="metric"><div class="ml">Tempo lavoro F02</div><div class="mv" id="time-2">—</div></div></div></div><div class="connector"><span id="arr-1">—</span></div></section>
-<section class="step"><div class="card" style="border-color:#392b65"><div class="topline"><span class="tag" style="color:var(--violet)">Serbatoio 2</span><span class="seq">03 / 07</span></div><h2 class="name">Stoccaggio 30 °Brix</h2><p class="desc">Volume stimato dopo F02</p><div class="tank"><div class="fill" id="fill-t1" style="background:#8060e844"></div><span id="pct-t1" style="color:var(--violet)">0%</span></div><div class="volume" style="color:var(--violet)"><span id="vol-t1">0</span> <small>hL</small></div><div class="fields"><div class="field"><label for="cap-t1">Capacità massima</label><div class="inputwrap"><input id="cap-t1" type="number" min="1" inputmode="decimal" value="500"><span class="unit">hL</span></div></div></div></div><div class="connector"><span id="arr-2">—</span></div></section>
-<section class="step"><div class="card" style="border-color:#653c2b"><div class="topline"><span class="tag" style="color:var(--orange)">F03</span><span class="seq">04 / 07</span></div><h2 class="name">2ª concentrazione</h2><p class="desc">Proporzione di taglio impostata</p><div class="fields"><div class="field"><label for="fin-3-hl">Ingresso</label><div class="inputwrap"><input id="fin-3-hl" type="number" min="0.01" inputmode="decimal" value="65"><span class="unit">hL</span></div></div><div class="field"><label for="fout-3-hl">Uscita</label><div class="inputwrap"><input id="fout-3-hl" type="number" min="0" inputmode="decimal" value="35"><span class="unit">hL</span></div></div></div><div class="metrics"><div class="metric full"><div class="ml">Rapporto di taglio</div><div class="mv" id="ratio-3" style="color:var(--orange)">—</div></div></div></div><div class="connector"><span id="arr-3">—</span></div></section>
-<section class="step"><div class="card" style="border-color:#653c2b"><div class="topline"><span class="tag" style="color:var(--orange)">Serbatoio 3</span><span class="seq">05 / 07</span></div><h2 class="name">Massa stimata 58 °Brix</h2><p class="desc">Stima ottenuta dalla proporzione F03 originale</p><div class="tank"><div class="fill" id="fill-t2" style="background:#f0703044"></div><span id="pct-t2" style="color:var(--orange)">0%</span></div><div class="volume" style="color:var(--orange)"><span id="vol-t2">0</span> <small>q</small></div><div class="fields"><div class="field"><label for="cap-t2">Capacità massima</label><div class="inputwrap"><input id="cap-t2" type="number" min="1" inputmode="decimal" value="300"><span class="unit">q</span></div></div></div></div><div class="connector"><span id="arr-4">—</span></div></section>
-<section class="step"><div class="card" style="border-color:#27513d"><div class="topline"><span class="tag" style="color:var(--green)">F04 · Torre Spray</span><span class="seq">06 / 07</span></div><h2 class="name">Essiccazione</h2><p class="desc">Produttività di riferimento</p><div class="fields"><div class="field wide"><label for="powder-conversion-rate">Fattore conversione spray</label><div class="inputwrap"><input id="powder-conversion-rate" type="number" min="0" inputmode="decimal" value="21"><span class="unit">q/h</span></div></div></div><div class="metrics"><div class="metric"><div class="ml">Portata equivalente</div><div class="mv" id="lbl-kg-ora">—</div></div><div class="metric"><div class="ml">Tempo stimato F04</div><div class="mv" id="time-4" style="color:var(--gold)">—</div></div></div></div><div class="connector"><span id="arr-5">—</span></div></section>
-<section class="step"><div class="card" style="border-color:#27513d"><div class="topline"><span class="tag" style="color:var(--green)">Confezionamento</span><span class="seq">07 / 07</span></div><h2 class="name">Conteggio sacchi stimato</h2><p class="desc">Calcolo mantenuto dal modello originale (ore ÷ ore/sacco)</p><div class="bags" id="bags-total">0</div><p class="desc">Sacchi previsti dal fattore temporale</p><div class="fields"><div class="field wide"><label for="bag-time-factor">Parametro temporale</label><div class="inputwrap"><input id="bag-time-factor" type="number" min="0.01" step="0.1" inputmode="decimal" value="1.3"><span class="unit">ore/sacco</span></div></div></div></div></section>
+
+<section class="step">
+<div class="card" style="border-color:#243e60">
+<div class="topline"><span class="tag" style="color:var(--blue)">Serbatoio 1</span><span class="seq">01 / 07</span></div>
+<h2 class="name">Siero crudo iniziale</h2><p class="desc">Quantità di siero da lavorare</p>
+<div class="tank"><div class="fill" id="fill-t0" style="background:#3888e844"></div><span id="pct-t0" style="color:var(--blue)">0%</span></div>
+<div class="volume" style="color:var(--blue)"><span id="vol-t0">0</span> <small>hL</small></div>
+<div class="fields">
+<div class="field"><label for="raw-qty">Quantità lavorazione</label><div class="inputwrap"><input id="raw-qty" type="number" min="0" step="10" inputmode="decimal" value="500"><span class="unit">hL</span></div></div>
+<div class="field"><label for="cap-t0">Capacità massima</label><div class="inputwrap"><input id="cap-t0" type="number" min="1" inputmode="decimal" value="1000"><span class="unit">hL</span></div></div>
+</div></div><div class="connector"><span id="arr-0">—</span></div>
+</section>
+
+<section class="step">
+<div class="card" style="border-color:#392b65">
+<div class="topline"><span class="tag" style="color:var(--violet)">F02 · HIRO</span><span class="seq">02 / 07</span></div>
+<h2 class="name">1ª concentrazione</h2><p class="desc">Target indicativo: 30 °Brix</p>
+<div class="fields">
+<div class="field"><label for="fin-2">Portata ingresso</label><div class="inputwrap"><input id="fin-2" type="number" min="0.01" inputmode="decimal" value="22500"><span class="unit">L/h</span></div></div>
+<div class="field"><label for="fout-2">Portata uscita</label><div class="inputwrap"><input id="fout-2" type="number" min="0.01" inputmode="decimal" value="4000"><span class="unit">L/h</span></div></div>
 </div>
-<section class="summary"><div class="section">▸ Ore di produzione e siero residuo</div><div class="card">
+<div class="metrics">
+<div class="metric"><div class="ml">Rapporto concentrazione</div><div class="mv" id="ratio-2" style="color:var(--violet)">—</div></div>
+<div class="metric"><div class="ml">Tempo lavoro F02</div><div class="mv" id="time-2">—</div></div>
+</div></div><div class="connector"><span id="arr-1">—</span></div>
+</section>
+
+<section class="step">
+<div class="card" style="border-color:#392b65">
+<div class="topline"><span class="tag" style="color:var(--violet)">Serbatoio 2</span><span class="seq">03 / 07</span></div>
+<h2 class="name">Stoccaggio 30 °Brix</h2><p class="desc">Siero prodotto da F02 più eventuale siero extra</p>
+<div class="tank"><div class="fill" id="fill-t1" style="background:#8060e844"></div><span id="pct-t1" style="color:var(--violet)">0%</span></div>
+<div class="volume" style="color:var(--violet)"><span id="vol-t1">0</span> <small>hL totali</small></div>
+<div class="fields">
+<div class="field"><label>Siero 30% prodotto (automatico)</label><div class="inputwrap"><input id="s30-produced-display" type="text" readonly value="0"><span class="unit">hL</span></div></div>
+<div class="field"><label for="s30-extra">Siero 30% extra</label><div class="inputwrap"><input id="s30-extra" type="number" min="0" step="0.1" inputmode="decimal" value="0"><span class="unit">hL</span></div></div>
+<div class="field"><label>Siero 30% totale</label><div class="inputwrap"><input id="s30-total-display" type="text" readonly value="0"><span class="unit">hL</span></div></div>
+<div class="field"><label for="cap-t1">Capacità massima</label><div class="inputwrap"><input id="cap-t1" type="number" min="1" inputmode="decimal" value="500"><span class="unit">hL</span></div></div>
+</div></div><div class="connector"><span id="arr-2">—</span></div>
+</section>
+
+<section class="step">
+<div class="card" style="border-color:#653c2b">
+<div class="topline"><span class="tag" style="color:var(--orange)">F03</span><span class="seq">04 / 07</span></div>
+<h2 class="name">2ª concentrazione</h2><p class="desc">Proporzione di taglio impostata</p>
+<div class="fields">
+<div class="field"><label for="fin-3-hl">Ingresso</label><div class="inputwrap"><input id="fin-3-hl" type="number" min="0.01" inputmode="decimal" value="65"><span class="unit">hL</span></div></div>
+<div class="field"><label for="fout-3-hl">Uscita</label><div class="inputwrap"><input id="fout-3-hl" type="number" min="0" inputmode="decimal" value="35"><span class="unit">hL</span></div></div>
+</div>
+<div class="metrics"><div class="metric full"><div class="ml">Rapporto di taglio</div><div class="mv" id="ratio-3" style="color:var(--orange)">—</div></div></div>
+</div><div class="connector"><span id="arr-3">—</span></div>
+</section>
+
+<section class="step">
+<div class="card" style="border-color:#653c2b">
+<div class="topline"><span class="tag" style="color:var(--orange)">Serbatoio 3</span><span class="seq">05 / 07</span></div>
+<h2 class="name">Stoccaggio 58 °Brix</h2><p class="desc">Siero 58% producibile più prodotto già realizzato</p>
+<div class="tank"><div class="fill" id="fill-t2" style="background:#f0703044"></div><span id="pct-t2" style="color:var(--orange)">0%</span></div>
+<div class="volume" style="color:var(--orange)"><span id="vol-t2">0</span> <small>q totali</small></div>
+<div class="fields">
+<div class="field"><label>Siero 58% producibile (automatico)</label><div class="inputwrap"><input id="q58-producible-display" type="text" readonly value="0"><span class="unit">q</span></div></div>
+<div class="field"><label for="q58-produced">Siero 58% prodotto</label><div class="inputwrap"><input id="q58-produced" type="number" min="0" step="0.1" inputmode="decimal" value="0"><span class="unit">q</span></div></div>
+<div class="field"><label>Siero 58% totale disponibile</label><div class="inputwrap"><input id="q58-total-display" type="text" readonly value="0"><span class="unit">q</span></div></div>
+<div class="field"><label for="cap-t2">Capacità massima</label><div class="inputwrap"><input id="cap-t2" type="number" min="1" inputmode="decimal" value="300"><span class="unit">q</span></div></div>
+</div></div><div class="connector"><span id="arr-4">—</span></div>
+</section>
+
+<section class="step">
+<div class="card" style="border-color:#27513d">
+<div class="topline"><span class="tag" style="color:var(--green)">F04 · Torre Spray</span><span class="seq">06 / 07</span></div>
+<h2 class="name">Essiccazione</h2><p class="desc">Produttività di riferimento applicata al totale disponibile di siero 58 °Brix</p>
+<div class="fields"><div class="field wide"><label for="powder-conversion-rate">Fattore conversione spray</label><div class="inputwrap"><input id="powder-conversion-rate" type="number" min="0" inputmode="decimal" value="21"><span class="unit">q/h</span></div></div></div>
+<div class="metrics">
+<div class="metric"><div class="ml">Portata equivalente</div><div class="mv" id="lbl-kg-ora">—</div></div>
+<div class="metric"><div class="ml">Tempo stimato F04</div><div class="mv" id="time-4" style="color:var(--gold)">—</div></div>
+</div></div><div class="connector"><span id="arr-5">—</span></div>
+</section>
+
+<section class="step">
+<div class="card" style="border-color:#27513d">
+<div class="topline"><span class="tag" style="color:var(--green)">Confezionamento</span><span class="seq">07 / 07</span></div>
+<h2 class="name">Conteggio sacchi stimato</h2><p class="desc">Calcolo mantenuto dal modello originale (ore ÷ ore/sacco)</p>
+<div class="bags" id="bags-total">0</div><p class="desc">Sacchi previsti dal fattore temporale</p>
+<div class="fields"><div class="field wide"><label for="bag-time-factor">Parametro temporale</label><div class="inputwrap"><input id="bag-time-factor" type="number" min="0.01" step="0.1" inputmode="decimal" value="1.3"><span class="unit">ore/sacco</span></div></div></div>
+</div></section>
+</div>
+
+<section class="summary">
+<div class="section">▸ Ore di produzione e siero residuo</div>
+<div class="card">
 <div class="fields">
 <div class="field"><label for="ore-produzione">Ore di produzione</label><div class="inputwrap"><input id="ore-produzione" type="number" min="0" step="0.5" inputmode="decimal" value="24"><span class="unit">ore</span></div></div>
 <div class="field"><label for="ore-lavoro">Ore di lavoro</label><div class="inputwrap"><input id="ore-lavoro" type="number" min="0" step="0.5" inputmode="decimal" value="8"><span class="unit">ore</span></div></div>
@@ -40,46 +122,234 @@ main{max-width:780px;margin:0 auto;padding:18px 14px calc(100px + env(safe-area-
 <div class="metric"><div class="ml">Ore residue produzione</div><div class="mv" id="ore-residue" style="color:var(--green)">—</div></div>
 <div class="metric"><div class="ml">Siero 30° Brix residuo</div><div class="mv" id="siero-residuo" style="color:var(--green)">—</div></div>
 </div>
-<p class="desc" style="margin:0">Formula: (ore residue × parametro 21) ÷ (parametro 35 ÷ parametro 65). I tre parametri sono quelli già modificabili nelle sezioni F04 e F03.</p>
+<p class="desc" style="margin:0">Formula originale: (ore residue × parametro 21) ÷ (parametro 35 ÷ parametro 65).</p>
 </div></section>
-<section class="summary"><div class="section">▸ Bilancio di massa totale</div><div class="card"><div class="sumrow"><span>Siero crudo caricato</span><strong id="sum-raw" style="color:var(--blue)">—</strong></div><div class="sumrow"><span>Stoccaggio generato 30 °Bx</span><strong id="sum-t1" style="color:var(--violet)">—</strong></div><div class="sumrow"><span>Massa calcolata 58 °Bx</span><strong id="sum-t2" style="color:var(--orange)">—</strong></div><div class="sumrow"><span>Acqua estratta stimata</span><strong id="sum-water">—</strong></div><div class="sumrow"><span>Polvere totale (modello originale)</span><strong id="sum-powder" style="color:var(--green)">—</strong></div></div><div class="buttons"><button class="btn" id="recalc" type="button">Ricalcola</button><button class="btn secondary" id="reset" type="button">Ripristina valori</button></div></section>
-<div class="notice"><b>Attenzione:</b> i risultati riproducono le formule del codice fornito e sono stime, non un bilancio massico convalidato. In particolare la conversione tra hL e quintali, la produzione di polvere e il numero di sacchi richiedono densità, umidità finale e peso del sacco per uso operativo. Non utilizzare queste stime per controllare l'impianto senza verifica tecnica.</div>
+
+<section class="summary">
+<div class="section">▸ Bilancio di massa totale</div>
+<div class="card">
+<div class="sumrow"><span>Siero crudo caricato</span><strong id="sum-raw" style="color:var(--blue)">—</strong></div>
+<div class="sumrow"><span>Siero 30% prodotto da F02</span><strong id="sum-t1-produced" style="color:var(--violet)">—</strong></div>
+<div class="sumrow"><span>Siero 30% extra</span><strong id="sum-t1-extra" style="color:var(--violet)">—</strong></div>
+<div class="sumrow"><span>Siero 30% totale</span><strong id="sum-t1" style="color:var(--violet)">—</strong></div>
+<div class="sumrow"><span>Siero 58% producibile</span><strong id="sum-t2-producible" style="color:var(--orange)">—</strong></div>
+<div class="sumrow"><span>Siero 58% già prodotto</span><strong id="sum-t2-produced" style="color:var(--orange)">—</strong></div>
+<div class="sumrow"><span>Siero 58% totale disponibile</span><strong id="sum-t2" style="color:var(--orange)">—</strong></div>
+<div class="sumrow"><span>Acqua estratta stimata</span><strong id="sum-water">—</strong></div>
+<div class="sumrow"><span>Polvere totale (modello originale)</span><strong id="sum-powder" style="color:var(--green)">—</strong></div>
+</div>
+<div class="buttons"><button class="btn" id="recalc" type="button">Ricalcola</button><button class="btn secondary" id="reset" type="button">Ripristina valori</button></div>
+</section>
+
+<div class="notice"><b>Attenzione:</b> i risultati riproducono le formule del codice fornito e sono stime, non un bilancio massico convalidato. In particolare la conversione tra hL e quintali, la produzione di polvere e il numero di sacchi richiedono densità, umidità finale e peso del sacco per uso operativo. Il siero 30% extra viene aggiunto al volume prodotto da F02; il siero 58% già prodotto viene sommato a quello producibile. Non utilizzare queste stime per controllare l'impianto senza verifica tecnica.</div>
 <p class="footer">SIERO PLANT · Parametri salvati sul dispositivo · Nessun collegamento a PLC/SCADA</p>
-</main><div class="toast" id="toast" role="status" aria-live="polite"></div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
 'use strict';
-const ids=['raw-qty','cap-t0','cap-t1','cap-t2','fin-2','fout-2','fin-3-hl','fout-3-hl','powder-conversion-rate','bag-time-factor','ore-produzione','ore-lavoro'];
+
+const ids=[
+'raw-qty','cap-t0','cap-t1','cap-t2',
+'fin-2','fout-2','s30-extra',
+'fin-3-hl','fout-3-hl','q58-produced',
+'powder-conversion-rate','bag-time-factor',
+'ore-produzione','ore-lavoro'
+];
+
 const defaults=Object.fromEntries(ids.map(id=>[id,document.getElementById(id).value]));
-const read=id=>{const s=document.getElementById(id).value.trim().replace(',','.');return s===''?0:Number(s)};
-const safe=(id,minimum=0)=>{const n=read(id);return Number.isFinite(n)?Math.max(minimum,n):minimum};
-const fmt=(n,d=0)=>Number.isFinite(n)?n.toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
+
+const read=id=>{
+ const s=document.getElementById(id).value.trim().replace(',','.');
+ return s===''?0:Number(s);
+};
+
+const safe=(id,minimum=0)=>{
+ const n=read(id);
+ return Number.isFinite(n)?Math.max(minimum,n):minimum;
+};
+
+const fmt=(n,d=0)=>
+ Number.isFinite(n)
+ ?n.toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d})
+ :'—';
+
 const put=(id,v)=>document.getElementById(id).textContent=v;
-const pct=(n,cap,id)=>{const p=Math.min(100,Math.max(0,n/cap*100));document.getElementById('fill-t'+id).style.height=p+'%';put('pct-t'+id,fmt(p,0)+'%')};
+
+const setInput=(id,v,d=2)=>{
+ document.getElementById(id).value=fmt(v,d);
+};
+
+const pct=(n,cap,id)=>{
+ const p=Math.min(100,Math.max(0,n/cap*100));
+ document.getElementById('fill-t'+id).style.height=p+'%';
+ put('pct-t'+id,fmt(p,0)+'%');
+};
+
 function calcolaFlussi(){
- const raw=safe('raw-qty'),cap0=Math.max(1,safe('cap-t0')),cap1=Math.max(1,safe('cap-t1')),cap2=Math.max(1,safe('cap-t2'));
- const fin2=Math.max(1,safe('fin-2')),fout2=Math.max(1,safe('fout-2'));
- const in3=Math.max(.1,safe('fin-3-hl')),out3=safe('fout-3-hl'),spray=safe('powder-conversion-rate'),bagFactor=Math.max(.01,safe('bag-time-factor'));
- const ratio2=fin2/fout2,rawL=raw*100,s30L=rawL/ratio2,s30=s30L/100,t2=rawL/fin2,ratio3=in3/out3;
- const q58=(s30/in3)*out3,kg58=q58*100,t4=spray>0?q58/spray:0,bags=t4/bagFactor;
- const waterF2=rawL-s30L,waterF3=Math.max(0,s30L-kg58),water=waterF2+waterF3;
- put('ratio-2',fmt(ratio2,2)+':1');put('ratio-3',Number.isFinite(ratio3)?fmt(ratio3,2)+':1':'—');
- put('time-2',fmt(t2,1)+' ore');put('time-4',fmt(t4,1)+' ore');put('lbl-kg-ora',fmt(spray*100)+' kg/h');
- put('vol-t0',fmt(raw));put('vol-t1',fmt(s30));put('vol-t2',fmt(q58,2));pct(raw,cap0,0);pct(s30,cap1,1);pct(q58,cap2,2);
- put('arr-0',fmt(fin2)+' L/h');put('arr-1',fmt(fout2)+' L/h');put('arr-2',fmt(s30)+' hL');put('arr-3',fmt(out3)+' hL');put('arr-4',fmt(q58,1)+' q');put('arr-5',fmt(spray)+' q/h');
- put('bags-total',fmt(Math.floor(bags)));put('sum-raw',fmt(raw)+' hL');put('sum-t1',fmt(s30)+' hL');put('sum-t2',fmt(q58,2)+' q');put('sum-water',fmt(water)+' kg');put('sum-powder',fmt(kg58)+' kg');
- // Ore residue e stima siero 30 °Brix residuo: (ore residue × spray) / (uscita F03 / ingresso F03)
- const oreProduzione=safe('ore-produzione'),oreLavoro=safe('ore-lavoro');
+
+ const raw=safe('raw-qty');
+ const cap0=Math.max(1,safe('cap-t0'));
+ const cap1=Math.max(1,safe('cap-t1'));
+ const cap2=Math.max(1,safe('cap-t2'));
+
+ const fin2=Math.max(1,safe('fin-2'));
+ const fout2=Math.max(1,safe('fout-2'));
+
+ const extra30=safe('s30-extra');
+ const in3=Math.max(.1,safe('fin-3-hl'));
+ const out3=safe('fout-3-hl');
+
+ const already58=safe('q58-produced');
+ const spray=safe('powder-conversion-rate');
+ const bagFactor=Math.max(.01,safe('bag-time-factor'));
+
+ // F02: calcolo del siero 30% prodotto
+ const ratio2=fin2/fout2;
+ const rawL=raw*100;
+ const s30Produced=rawL/ratio2/100;
+
+ // Serbatoio 2: prodotto + extra
+ const s30Total=s30Produced+extra30;
+
+ // F03: il calcolo considera tutto il siero 30% disponibile
+ const ratio3=out3>0?in3/out3:Infinity;
+ const q58Producible=(s30Total/in3)*out3;
+
+ // Serbatoio 3: producibile + già prodotto
+ const q58Total=q58Producible+already58;
+
+ // F04: calcoli sul totale disponibile
+ const kg58Total=q58Total*100;
+ const t4=spray>0?q58Total/spray:0;
+ const bags=t4/bagFactor;
+
+ // Stima acqua estratta
+ const waterF2=rawL-(s30Produced*100);
+ const waterF3=Math.max(0,(s30Total*100)-kg58Total);
+ const water=waterF2+waterF3;
+
+ put('ratio-2',fmt(ratio2,2)+':1');
+ put('ratio-3',Number.isFinite(ratio3)?fmt(ratio3,2)+':1':'—');
+
+ put('time-2',fmt(rawL/fin2,1)+' ore');
+ put('time-4',fmt(t4,1)+' ore');
+ put('lbl-kg-ora',fmt(spray*100)+' kg/h');
+
+ put('vol-t0',fmt(raw));
+ put('vol-t1',fmt(s30Total));
+ put('vol-t2',fmt(q58Total,2));
+
+ setInput('s30-produced-display',s30Produced);
+ setInput('s30-total-display',s30Total);
+ setInput('q58-producible-display',q58Producible);
+ setInput('q58-total-display',q58Total);
+
+ pct(raw,cap0,0);
+ pct(s30Total,cap1,1);
+ pct(q58Total,cap2,2);
+
+ put('arr-0',fmt(fin2)+' L/h');
+ put('arr-1',fmt(fout2)+' L/h');
+ put('arr-2',fmt(s30Total)+' hL');
+ put('arr-3',fmt(out3)+' hL');
+ put('arr-4',fmt(q58Total,1)+' q');
+ put('arr-5',fmt(spray)+' q/h');
+
+ put('bags-total',fmt(Math.floor(bags)));
+
+ put('sum-raw',fmt(raw)+' hL');
+
+ put('sum-t1-produced',fmt(s30Produced,2)+' hL');
+ put('sum-t1-extra',fmt(extra30,2)+' hL');
+ put('sum-t1',fmt(s30Total,2)+' hL');
+
+ put('sum-t2-producible',fmt(q58Producible,2)+' q');
+ put('sum-t2-produced',fmt(already58,2)+' q');
+ put('sum-t2',fmt(q58Total,2)+' q');
+
+ put('sum-water',fmt(water)+' kg');
+ put('sum-powder',fmt(kg58Total)+' kg');
+
+ // Ore residue: formula originale mantenuta
+ const oreProduzione=safe('ore-produzione');
+ const oreLavoro=safe('ore-lavoro');
  const oreResidue=Math.max(0,oreProduzione-oreLavoro);
- const siero30Residuo=(out3>0 && in3>0)?(oreResidue*spray)/(out3/in3):0;
+
+ const siero30Residuo=(out3>0 && in3>0)
+ ?(oreResidue*spray)/(out3/in3)
+ :0;
+
  put('ore-residue',fmt(oreResidue,1)+' h');
  put('siero-residuo',fmt(siero30Residuo,2)+' q');
 }
-function toast(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1900)}
-function persist(){try{localStorage.setItem('siero-plant-light-v2',JSON.stringify(Object.fromEntries(ids.map(id=>[id,document.getElementById(id).value]))));put('save-status','● Salvato')}catch(e){put('save-status','● Non salvato')}}
-try{const stored=JSON.parse(localStorage.getItem('siero-plant-light-v2')||'null');if(stored&&typeof stored==='object')ids.forEach(id=>{if(Object.hasOwn(stored,id))document.getElementById(id).value=stored[id]})}catch(e){}
-ids.forEach(id=>document.getElementById(id).addEventListener('input',()=>{calcolaFlussi();persist()}));
-document.getElementById('recalc').addEventListener('click',()=>{calcolaFlussi();persist();toast('Calcoli aggiornati')});
-document.getElementById('reset').addEventListener('click',()=>{if(!confirm('Ripristinare tutti i valori iniziali?'))return;ids.forEach(id=>document.getElementById(id).value=defaults[id]);calcolaFlussi();persist();toast('Valori ripristinati')});
+
+function toast(message){
+ const el=document.getElementById('toast');
+ el.textContent=message;
+ el.classList.add('show');
+ setTimeout(()=>el.classList.remove('show'),1900);
+}
+
+function persist(){
+ try{
+  const values=Object.fromEntries(
+   ids.map(id=>[id,document.getElementById(id).value])
+  );
+  localStorage.setItem('siero-plant-light-v3',JSON.stringify(values));
+  put('save-status','● Salvato');
+ }catch(e){
+  put('save-status','● Non salvato');
+ }
+}
+
+// Recupera i dati della nuova versione.
+// Se non esistono, importa i dati precedentemente salvati
+// nella versione v2, mantenendo i parametri già inseriti.
+try{
+ let stored=JSON.parse(localStorage.getItem('siero-plant-light-v3')||'null');
+
+ if(!stored){
+  const old=JSON.parse(localStorage.getItem('siero-plant-light-v2')||'null');
+  if(old && typeof old==='object'){
+   stored=old;
+  }
+ }
+
+ if(stored && typeof stored==='object'){
+  ids.forEach(id=>{
+   if(Object.hasOwn(stored,id)){
+    document.getElementById(id).value=stored[id];
+   }
+  });
+ }
+}catch(e){}
+
+ids.forEach(id=>{
+ document.getElementById(id).addEventListener('input',()=>{
+  calcolaFlussi();
+  persist();
+ });
+});
+
+document.getElementById('recalc').addEventListener('click',()=>{
+ calcolaFlussi();
+ persist();
+ toast('Calcoli aggiornati');
+});
+
+document.getElementById('reset').addEventListener('click',()=>{
+ if(!confirm('Ripristinare tutti i valori iniziali?'))return;
+
+ ids.forEach(id=>{
+  document.getElementById(id).value=defaults[id];
+ });
+
+ calcolaFlussi();
+ persist();
+ toast('Valori ripristinati');
+});
+
 calcolaFlussi();
 </script>
 </body>
